@@ -1,1 +1,1 @@
-# odin-recipes
+Mini Project from open source The Odin Project
